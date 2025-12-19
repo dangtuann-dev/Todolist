@@ -1,0 +1,84 @@
+﻿*,
+::after,
+::before {
+  box-sizing: border-box;
+  vertical-align: bottom;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+html {
+  font-size: 62.5%;
+}
+html,
+body {
+  scroll-behavior: smooth;
+  background-color: #1f1f1f;
+}
+body {
+  font-size: 1.6rem;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+a {
+  text-decoration: none;
+}
+input,
+button,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+button {
+  border: none;
+  outline: none;
+  background: transparent;
+}
+.container{
+  padding-top: 50px;
+  width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.square {
+  width: 20px;
+  height: 20px;
+  margin-right: 5px;
+}
+#todo-list li {
+  display: flex;
+  gap: 2px;
+  justify-content: flex-start;
+  align-items: center;
+  color: white;
+  fill: #808080;
+  padding: 5px 0;
+}
+#submit{
+  color: white;
+  fill: white;
+  padding: 4px 6px;
+  background-color: #d04348;
+  border-radius: 5px;
+}
+#todo-input{
+  border: 1px solid  #808080;
+  background-color: #1f1f1f;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+}
+#todo-input:focus {
+    outline: none;
+    outline: 0;
+}
+#todo-input:placeholder-shown + button {
+    opacity: 0.5;
+    pointer-events: none; 
+    cursor: not-allowed;
+}
+.todo-box{
+  display: flex;
+  gap: 5px;
+}
