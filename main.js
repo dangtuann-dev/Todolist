@@ -15,7 +15,7 @@ submitBtn.onclick = function () {
   const value = inputValue.value;
   if (value) {
     const li = document.createElement("li");
-    li.innerHTML = `${square} ${value}`;
+    li.innerHTML = `${square} ${squareCheck} <span>${value}</span>`;
     todoList.appendChild(li);
     inputValue.value = "";
   }
@@ -24,17 +24,5 @@ submitBtn.onclick = function () {
 todoList.onclick = function (e) {
   const li = e.target.closest("li");
   if (!li) return;
-  const oldIcon = li.querySelector("svg");
-  const newIcon = createElementFromHTML(squareCheck);
-  if (oldIcon) {
-    li.replaceChild(newIcon, oldIcon);
-  }
-  setTimeout(() => {
-    li.remove();
-  }, 300);
+  li.remove();
 };
-function createElementFromHTML(htmlString) {
-  const div = document.createElement("div");
-  div.innerHTML = htmlString.trim();
-  return div.firstChild;
-}
